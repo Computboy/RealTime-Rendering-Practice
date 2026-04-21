@@ -1,0 +1,28 @@
+# Rhino
+newmtl cart
+Ka 0.0000 0.0000 0.0000
+Kd 0.9804 0.9804 0.9804
+Ks 0.8000 0.8000 0.8000
+Tf 0.0000 0.0000 0.0000
+d 1.0000
+Ns 204.0000
+map_Kd Unnamed.png
+map_Bump Unnamed-1.png
+newmtl mugs
+Ka 0.0000 0.0000 0.0000
+Kd 0.9804 0.9804 0.9804
+Ks 0.8000 0.8000 0.8000
+Tf 0.0000 0.0000 0.0000
+d 1.0000
+Ns 204.0000
+map_Kd Unnamed-2.png
+map_Bump Unnamed-4.png
+newmtl props
+Ka 0.0000 0.0000 0.0000
+Kd 0.9804 0.9804 0.9804
+Ks 0.8000 0.8000 0.8000
+Tf 0.0000 0.0000 0.0000
+d 1.0000
+Ns 204.0000
+map_Kd Unnamed-5.png
+map_Bump Unnamed-7.png

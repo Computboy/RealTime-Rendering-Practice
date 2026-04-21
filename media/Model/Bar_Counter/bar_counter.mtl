@@ -1,0 +1,33 @@
+# Rhino
+newmtl bot
+
+# ---- Base Color (Albedo) ----
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+map_Kd bottle_Base_color.png
+
+# ---- Specular (占位，PBR 不用) ----
+Ks 0.04 0.04 0.04
+Ns 32.0
+
+# ---- Normal Map (OpenGL) ----
+map_Bump bottle_Normal_OpenGL.png
+
+# ---- Opacity ----
+d 1.0
+map_d bottle_Opacity.png
+
+
+newmtl diffuse_0_0_0_255
+
+# ---- Base Color (Albedo) ----
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+map_Kd DefaultMaterial_Base_color.png
+
+# ---- Specular (占位，PBR 不用) ----
+Ks 0.04 0.04 0.04
+Ns 32.0
+
+# ---- Normal Map (OpenGL) ----
+map_Bump DefaultMaterial_Normal_OpenGL.png

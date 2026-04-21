@@ -1,0 +1,28 @@
+# Rhino
+newmtl Brass.001
+Ka 0.0000 0.0000 0.0000
+Kd 0.0000 0.0000 0.0000
+Ks 0.9804 0.9804 0.9804
+Tf 0.0000 0.0000 0.0000
+d 1.0000
+Ns 255.0000
+map_Kd rdk0200-0200-90C69A7F.png
+map_Bump Unnamed-6.png
+newmtl Mahogany_Top.001
+Ka 0.0000 0.0000 0.0000
+Kd 0.9804 0.9804 0.9804
+Ks 0.8000 0.8000 0.8000
+Tf 0.0000 0.0000 0.0000
+d 1.0000
+Ns 204.0000
+map_Kd Unnamed-2.png
+map_Bump Unnamed-4.png
+newmtl Mahogany_Sides_and_Legs
+Ka 0.0000 0.0000 0.0000
+Kd 0.9804 0.9804 0.9804
+Ks 0.8000 0.8000 0.8000
+Tf 0.0000 0.0000 0.0000
+d 1.0000
+Ns 204.0000
+map_Kd Unnamed.png
+map_Bump Unnamed-1.png

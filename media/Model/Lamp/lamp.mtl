@@ -1,0 +1,61 @@
+# Rhino
+newmtl Lamp_Material
+Ka 0.0000 0.0000 0.0000
+Kd 0.9804 0.9804 0.9804
+Ks 0.8000 0.8000 0.8000
+Tf 0.0000 0.0000 0.0000
+d 1.0000
+Ns 204.0000
+map_Kd Unnamed-9-1.png
+map_Bump Unnamed-11-1.png
+newmtl Filament_Material
+Ka 0.0000 0.0000 0.0000
+Kd 0.9804 0.9804 0.9804
+Ks 0.1765 0.1765 0.1765
+Tf 1.0000 1.0000 1.0000
+d 1.0000
+Ns 45.6158
+map_Kd Unnamed-15-1.png
+newmtl Bulb_Glass
+Ka 0.0000 0.0000 0.0000
+Kd 0.0000 0.0000 0.0000
+Ks 0.8980 0.8980 0.8980
+Tf 1.0000 1.0000 1.0000
+d 1.0000
+Ns 229.7940
+newmtl Flame
+Ka 0.0000 0.0000 0.0000
+Kd 0.9804 0.9804 0.9804
+Ks 0.1765 0.1765 0.1765
+Tf 1.0000 1.0000 1.0000
+d 1.0000
+Ns 45.6158
+map_Kd rdk$0200-0200-F08AB782.png
+newmtl Shell
+Ka 0.0000 0.0000 0.0000
+Kd 0.9804 0.9804 0.9804
+Ks 0.8000 0.8000 0.8000
+Tf 0.4157 0.4157 0.4157
+d 1.0000
+Ns 204.0000
+map_Kd Unnamed-7-1.png
+map_Bump Unnamed-6-1.png
+newmtl Inner
+Ka 0.0000 0.0000 0.0000
+Kd 0.9804 0.9804 0.9804
+Ks 0.8000 0.8000 0.8000
+Tf 0.0000 0.0000 0.0000
+d 1.0000
+Ns 204.0000
+map_Kd Unnamed-5-1.png
+map_Bump Unnamed-6-1.png
+newmtl Shade
+Ka 0.0000 0.0000 0.0000
+Kd 0.9804 0.9804 0.9804
+Ks 0.8000 0.8000 0.8000
+Tf 1.0000 1.0000 1.0000
+d 1.0000
+Ns 204.0000
+map_Kd Unnamed-0-1.png
+map_Bump Unnamed-3-1.png
+map_D Unnamed-4-r.png

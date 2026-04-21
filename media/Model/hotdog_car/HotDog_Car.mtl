@@ -1,0 +1,145 @@
+# Blender 4.4.3 MTL File: 'None'
+# www.blender.org
+
+newmtl ChairMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ChairMat_baseColor.jpeg
+map_Bump ChairMat_normal.png
+
+newmtl ChalkBoardMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ChalkBoardMat_baseColor.jpeg
+map_Bump ChalkBoardMat_normal.png
+
+newmtl HotdogMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd HotdogMat_baseColor.jpeg
+map_Bump HotdogMat_normal.png
+
+newmtl LightsPaneLMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd LightsPaneLMat_baseColor.jpeg
+map_Ke LightsPaneLMat_emissive.jpeg
+map_Bump LightsPaneLMat_normal.png
+
+newmtl MetalMirrorsMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd MetalMirrorsMat_baseColor.png
+map_d MetalMirrorsMat_baseColor.png
+map_Bump MetalMirrorsMat_normal.png
+
+newmtl MetalPipeMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd MetalPipeMat_baseColor.jpeg
+map_Bump MetalPipeMat_normal.png
+
+newmtl RadioMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd RadioMat_baseColor.jpeg
+map_Bump RadioMat_normal.png
+
+newmtl ShadeClothMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ShadeClothMat_baseColor.jpeg
+map_Bump ShadeClothMat_normal.png
+
+newmtl SteeringWheelMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd SteeringWheelMat_baseColor.jpeg
+map_Bump SteeringWheelMat_normal.png
+
+newmtl VanMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd VanMat_baseColor.png
+map_d VanMat_baseColor.png
+map_Bump VanMat_normal.png
+
+newmtl WheelsMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd WheelsMat_baseColor.jpeg
+map_Bump WheelsMat_normal.png
+
+newmtl WindowsMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd WindowsMat_baseColor.png
+map_d WindowsMat_baseColor.png
+map_Bump WindowsMat_normal.png
+
+newmtl WoodenBenchMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd WoodenBenchMat_baseColor.jpeg
+map_Bump WoodenBenchMat_normal.png
